@@ -59,7 +59,7 @@ See `bench/README.md`.
 
 ## Citation
 
-See `CITATION.cff`. The paper describing IfcReduce will be added on publication.
+Paper under review...
 
 ## Licence
 
