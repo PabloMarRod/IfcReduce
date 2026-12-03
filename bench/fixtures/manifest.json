@@ -1,0 +1,2696 @@
+[
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-0",
+  "kind": "Negative",
+  "title": "Minimal clean model: every ingredient, no duplication",
+  "require": [],
+  "forbid": [
+   "*"
+  ],
+  "severity": "",
+  "entities": [],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "wall2",
+   "slab_typed",
+   "column",
+   "storey2",
+   "classification"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-2.2",
+  "kind": "Negative",
+  "title": "Two files with no shared GlobalIds",
+  "require": [],
+  "forbid": [
+   "CROSS_FILE_GUID"
+  ],
+  "severity": "",
+  "entities": [],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-2.2s",
+  "kind": "Negative",
+  "title": "Discipline files sharing the GlobalIds of their spatial structure (decision D-07)",
+  "require": [],
+  "forbid": [
+   "CROSS_FILE_GUID"
+  ],
+  "severity": "",
+  "entities": [],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.1",
+  "kind": "Negative",
+  "title": "Same element 100 m away: repetition, not duplication",
+  "require": [],
+  "forbid": [
+   "DUP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "0AomMhvaP8DgKKczmgovKX",
+   "1hArCIGmTB18jDVM2MOfPH"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.1p",
+  "kind": "Negative",
+  "title": "Two connected ports at the same point (decision D-06)",
+  "require": [],
+  "forbid": [
+   "DUP_ELEMENT",
+   "OVERLAP_ELEMENT",
+   "SEMANTIC_DUP",
+   "SUPERSEDED_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "0HWjRqCRv7o8BLGw_T5b9g",
+   "1Q0J3zBin4Yxj2v9ECJ$Z4"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.1q",
+  "kind": "Negative",
+  "title": "Coupling: four connected ports at one point (decision D-06)",
+  "require": [],
+  "forbid": [
+   "DUP_ELEMENT",
+   "OVERLAP_ELEMENT",
+   "SEMANTIC_DUP",
+   "SUPERSEDED_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "0UQERsZRX13gfBBQOy2F$V",
+   "3ieb8r7dv5pv1VGLb_7TJV",
+   "04f3WMdcj8qe12A72T4ldj",
+   "0DiD6HWPL0pB_3vVjtYgyv"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.2a",
+  "kind": "Negative",
+  "title": "Door filling an opening in a wall",
+  "require": [],
+  "forbid": [
+   "OVERLAP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "3lUm5YVvv2dPnlLhqunOQp",
+   "1mq7d_AfrA3xjpoiIkVlNw",
+   "3F6To4cdnEQQb6OXvPSk97"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.2b",
+  "kind": "Negative",
+  "title": "Parts of one assembly sharing the assembly's origin",
+  "require": [],
+  "forbid": [
+   "OVERLAP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "21X50rhJ94hfiyxP7cyWI$",
+   "1vmEA_goH61hoqogeOzofu"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.2c",
+  "kind": "Negative",
+  "title": "Column centred inside a column twice its width (D-11)",
+  "require": [],
+  "forbid": [
+   "OVERLAP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "1nygOrQQz2FBj0QaRo27o2",
+   "2wI8VgcarE4u3Cg24jtENh"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "column"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.2ft",
+  "kind": "Negative",
+  "title": "Feet: same kind of copy 180 mm away",
+  "require": [],
+  "forbid": [
+   "OVERLAP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "0wouTEM1vCYuPvQiCGZ4B8",
+   "10wJq6ymjANO7YqnRc0FYB"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "ft",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.2g",
+  "kind": "Negative",
+  "title": "Copy with one different value at the same placement, geometry 5 m away (D-10)",
+  "require": [],
+  "forbid": [
+   "OVERLAP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "1g1jYr46vFMeS4TuyoisRL",
+   "1gwPG6U954SfIlAZGihIjP"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.2m",
+  "kind": "Negative",
+  "title": "Metres: same kind of copy 0.5 m away",
+  "require": [],
+  "forbid": [
+   "OVERLAP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "1E2vgkewX638ePFu4QL9pZ",
+   "2_ZXCWkyj7f8Hfnu2UgK9H"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "m",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.3",
+  "kind": "Negative",
+  "title": "Proxy at a typed element's place with different geometry",
+  "require": [],
+  "forbid": [
+   "REDUNDANT_PROXY"
+  ],
+  "severity": "",
+  "entities": [
+   "2y1r2BxGX96ABHZLX0oonu",
+   "3oMVyG$VP11gjtCPY2Livj"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.4",
+  "kind": "Negative",
+  "title": "Semantically equal elements at different places",
+  "require": [],
+  "forbid": [
+   "SEMANTIC_DUP"
+  ],
+  "severity": "",
+  "entities": [
+   "3rX5Z8kbv0DA_q0jwQxsNq",
+   "1b2rWFlYn3lxU5wZ_Zso6E"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.4g",
+  "kind": "Negative",
+  "title": "Semantic copy at the same placement, geometry 5 m away (D-10)",
+  "require": [],
+  "forbid": [
+   "SEMANTIC_DUP"
+  ],
+  "severity": "",
+  "entities": [
+   "0iVNSDOWT69PBH0pFIdY7r",
+   "06mMBxcur8wOWjiYWFO1IF"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.4m",
+  "kind": "Negative",
+  "title": "Metres: semantically equal copy 5 m away",
+  "require": [],
+  "forbid": [
+   "SEMANTIC_DUP"
+  ],
+  "severity": "",
+  "entities": [
+   "1x4G1LPH539wapwNjGfCAI",
+   "3zDPoVRJ57SPfzfz5my12F"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "m",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.5",
+  "kind": "Negative",
+  "title": "Wall in one file, beam at the same place in another",
+  "require": [],
+  "forbid": [
+   "CROSS_DISCIPLINE_OVERLAP"
+  ],
+  "severity": "",
+  "entities": [
+   "1sV91OG6LCEPUNPE8MTd4A",
+   "0a5d74Ig9CSwUho3pvT5Wl"
+  ],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.5g",
+  "kind": "Negative",
+  "title": "Same element class at the same placement in two files, geometry 5 m apart (D-10)",
+  "require": [],
+  "forbid": [
+   "CROSS_DISCIPLINE_OVERLAP"
+  ],
+  "severity": "",
+  "entities": [
+   "1UdGWzzqv8Aek47v27QLjA",
+   "0stI2L76P8quFTJUVPDLlc"
+  ],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.5m",
+  "kind": "Negative",
+  "title": "Metres: same element class 5 m apart in two files",
+  "require": [],
+  "forbid": [
+   "CROSS_DISCIPLINE_OVERLAP"
+  ],
+  "severity": "",
+  "entities": [
+   "1TmcWJUubCDQrLbkSKwfi4",
+   "0ySg8HTVfEiuy5GhjIFltF"
+  ],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "m",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.5p",
+  "kind": "Negative",
+  "title": "Ports of two discipline files meeting at one point (as D-06)",
+  "require": [],
+  "forbid": [
+   "CROSS_DISCIPLINE_OVERLAP"
+  ],
+  "severity": "",
+  "entities": [
+   "23clMCVOb3OBQGSwIABCS8",
+   "0529F_6O13qeG29MN3UyRK"
+  ],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.5s",
+  "kind": "Negative",
+  "title": "Federated files share site, building and storey",
+  "require": [],
+  "forbid": [
+   "CROSS_DISCIPLINE_OVERLAP"
+  ],
+  "severity": "",
+  "entities": [],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.5z",
+  "kind": "Negative",
+  "title": "Same element class placed at the model origin in two files, geometry 5 m apart",
+  "require": [],
+  "forbid": [
+   "CROSS_DISCIPLINE_OVERLAP"
+  ],
+  "severity": "",
+  "entities": [
+   "36OuhIwbf3HOyyZnmNRzps",
+   "0$p73sL_552hyUx7SqUbUe"
+  ],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.6",
+  "kind": "Negative",
+  "title": "Co-located elements of different classes, a year apart",
+  "require": [],
+  "forbid": [
+   "SUPERSEDED_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "3eNFUci8b5ngPcMe643n4x",
+   "0UaCu28eb9FAInUkh_Mx1B"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "slab"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.7",
+  "kind": "Negative",
+  "title": "Phase Demolished = 'None'",
+  "require": [],
+  "forbid": [
+   "PHASE_CONFLICT"
+  ],
+  "severity": "",
+  "entities": [
+   "15IaOgNn1D89gw3nUMH7$F"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.8",
+  "kind": "Negative",
+  "title": "Storeys at the same elevation in different buildings",
+  "require": [],
+  "forbid": [
+   "DUP_STOREY"
+  ],
+  "severity": "",
+  "entities": [
+   "0r8VAYpQH1lhqX5WeGX$Sl",
+   "2q1wgKxbb7V9vCO5q1UZWU"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-3.8m",
+  "kind": "Negative",
+  "title": "Metres: storeys 0.4 m apart in one building",
+  "require": [],
+  "forbid": [
+   "DUP_STOREY"
+  ],
+  "severity": "",
+  "entities": [
+   "2gi0GotdjF6vooQ4Yib3XX",
+   "38hx77cTXBlh5q_Jj2akJ7"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "m",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-4.1",
+  "kind": "Negative",
+  "title": "Proxy 'Highlight marker' (contains 'light')",
+  "require": [],
+  "forbid": [
+   "MISCLASS_PROXY"
+  ],
+  "severity": "",
+  "entities": [
+   "1Vft8ReFf4zwJTrfZKF3bc"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-4.2",
+  "kind": "Negative",
+  "title": "Proxy share below 10%",
+  "require": [],
+  "forbid": [
+   "HIGH_PROXY_RATIO"
+  ],
+  "severity": "",
+  "entities": [],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "walls10"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-5.2",
+  "kind": "Negative",
+  "title": "Wall type and slab type with the same name",
+  "require": [],
+  "forbid": [
+   "NEAR_DUP_TYPE"
+  ],
+  "severity": "",
+  "entities": [
+   "07nT1gr$P0ie001Cf6Q6Ao",
+   "3f9pA9ze5CbgSDwbifPS2U"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-6.1",
+  "kind": "Negative",
+  "title": "Property set and quantity set with the same name",
+  "require": [],
+  "forbid": [
+   "DUP_PSET_ON_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "1uQqP3yHzAcA0A7ZM9xS6i"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-6.1u",
+  "kind": "Negative",
+  "title": "Property sets without a name on an element and on its type",
+  "require": [],
+  "forbid": [
+   "DUP_PSET_ON_ELEMENT",
+   "SHARED_PSET",
+   "SHARED_PSET_STRUCTURAL",
+   "SHARED_PSET_ACCIDENTAL",
+   "REDUNDANT_INSTANCE_PSET"
+  ],
+  "severity": "",
+  "entities": [
+   "2fGNF0wI9DbBtopmAvSoOa"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-6.2",
+  "kind": "Negative",
+  "title": "Duplicated set with identical values",
+  "require": [],
+  "forbid": [
+   "CONTRADICTORY_PROPS"
+  ],
+  "severity": "",
+  "entities": [
+   "1ceU3OXc5ByOvlyX9R1oR_"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-6.3",
+  "kind": "Negative",
+  "title": "One property set entity shared by two elements",
+  "require": [],
+  "forbid": [
+   "SHARED_PSET",
+   "SHARED_PSET_STRUCTURAL",
+   "SHARED_PSET_ACCIDENTAL"
+  ],
+  "severity": "",
+  "entities": [
+   "0iTcNyAKbCOeEMGQKPGmW3",
+   "342gXxQ754IvhBooEB_E3U"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "slab"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-6.5",
+  "kind": "Negative",
+  "title": "Width and Height in one set",
+  "require": [],
+  "forbid": [
+   "SYNONYM_PROPS",
+   "SYNONYM_CONFLICT"
+  ],
+  "severity": "",
+  "entities": [
+   "206yxsIG90R9uY$gHfNhvb"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-6.6",
+  "kind": "Negative",
+  "title": "Instance set overriding a type value",
+  "require": [],
+  "forbid": [
+   "REDUNDANT_INSTANCE_PSET"
+  ],
+  "severity": "",
+  "entities": [
+   "2$XIkJXSb9U96sC6lVQroH"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-6.6b",
+  "kind": "Negative",
+  "title": "Type carries a set its instance does not have",
+  "require": [],
+  "forbid": [
+   "REDUNDANT_INSTANCE_PSET"
+  ],
+  "severity": "",
+  "entities": [
+   "0JKeDBD6b98vUIluRipEZl"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-6.7a",
+  "kind": "Negative",
+  "title": "IFC2X3: identical property set copied on two types, as the schema requires",
+  "require": [],
+  "forbid": [
+   "SHARED_TYPE_PSET"
+  ],
+  "severity": "",
+  "entities": [
+   "1j8lNTetLAZQzt9EJL8MaY",
+   "1Kl79JzSbAYuOE3hfIboz$"
+  ],
+  "scope": "file",
+  "schema": "IFC2X3",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "slab_typed"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-6.7b",
+  "kind": "Negative",
+  "title": "IFC4: one property set shared by two types",
+  "require": [],
+  "forbid": [
+   "SHARED_TYPE_PSET"
+  ],
+  "severity": "",
+  "entities": [
+   "0cyCLFlTjAjQeIi3kMnjkR",
+   "0hQBeUoh513RhMe7P1Obb_"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "slab_typed"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-7.1",
+  "kind": "Negative",
+  "title": "Column contained in one storey and referenced in another",
+  "require": [],
+  "forbid": [
+   "DUP_SPATIAL_CONTAINMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "2CP0MICirDKAQG_gehphbY"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "column",
+   "storey2"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-7.2",
+  "kind": "Negative",
+  "title": "Type and instance each with one material association",
+  "require": [],
+  "forbid": [
+   "DUP_MATERIAL_ASSOC"
+  ],
+  "severity": "",
+  "entities": [
+   "3EMq73PnTEgeH3Ap029OF1"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-7.3a",
+  "kind": "Negative",
+  "title": "Element classified in two systems",
+  "require": [],
+  "forbid": [
+   "DUP_CLASSIFICATION"
+  ],
+  "severity": "",
+  "entities": [
+   "3eK_$D7_5ESQI8PekO9mHo"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "slab",
+   "classification"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-7.3b",
+  "kind": "Negative",
+  "title": "Project linked to the two systems it uses",
+  "require": [],
+  "forbid": [
+   "DUP_CLASSIFICATION"
+  ],
+  "severity": "",
+  "entities": [
+   "2Wbj9ZQ6PDm8QfJXHqfJ$6"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "classification"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-7.4",
+  "kind": "Negative",
+  "title": "Element in two different groups",
+  "require": [],
+  "forbid": [
+   "DUP_GROUP_ASSIGN"
+  ],
+  "severity": "",
+  "entities": [
+   "07Hn81cef8YOsBfOvHc4Eo"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-7.6",
+  "kind": "Negative",
+  "title": "Assembly contained; its parts aggregated only",
+  "require": [],
+  "forbid": [
+   "PARALLEL_DECOMPOSITION"
+  ],
+  "severity": "",
+  "entities": [
+   "1kmtzuXbn3x977LI15g8DT",
+   "0mMASV7IH7wQjYG8e5jDXg"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.1a",
+  "kind": "Negative",
+  "title": "Columns reusing one RepresentationMap via IfcMappedItem",
+  "require": [],
+  "forbid": [
+   "DUP_GEOMETRY"
+  ],
+  "severity": "",
+  "entities": [
+   "0__A_BTH98sgGCapNSm7RF",
+   "3r3tC9l116JRuiKsa5SSGH",
+   "1PJ6qxxDf7IQRKoEbOaK1i"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.1b",
+  "kind": "Negative",
+  "title": "Surface-model geometry differing by one vertex",
+  "require": [],
+  "forbid": [
+   "DUP_GEOMETRY"
+  ],
+  "severity": "",
+  "entities": [
+   "3iqhnNl718F9gf9PQTItky",
+   "0Fv1bL1Qf6VBrwuWNTbyJz"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.1m",
+  "kind": "Negative",
+  "title": "Identical geometry on two walls whose materials have different colours",
+  "require": [],
+  "forbid": [
+   "DUP_ELEMENT",
+   "OVERLAP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "2adIjg$uP2Ax9nefaw3CxI",
+   "0BsfRl8sn1nBoYyY_a$uSM"
+  ],
+  "scope": "file",
+  "schema": "IFC2X3",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.2",
+  "kind": "Negative",
+  "title": "Element with 'Body' and 'Axis' representations",
+  "require": [],
+  "forbid": [
+   "DUP_REP_CONTEXT"
+  ],
+  "severity": "",
+  "entities": [
+   "0FmEhO5wP4QRFUyHkZ9rll"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.3",
+  "kind": "Negative",
+  "title": "Mapped items reusing one RepresentationMap",
+  "require": [],
+  "forbid": [
+   "DUP_MAPPED_ITEM"
+  ],
+  "severity": "",
+  "entities": [
+   "35wU9Qyab3ihU8fWjG0BtZ",
+   "0EtvMsNsr0xgOFLt8e0gkc",
+   "2nSnfYdFr6t8lMal9O_TXl"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.3m",
+  "kind": "Negative",
+  "title": "Identical representation maps on two types whose materials have different colours",
+  "require": [],
+  "forbid": [
+   "DUP_TYPE",
+   "DUP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "0TUiK4Xfb7Xx2y0uKIZKer",
+   "0_NoejwOD3LQFZJeoXU3Hu"
+  ],
+  "scope": "file",
+  "schema": "IFC2X3",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.3s",
+  "kind": "Negative",
+  "title": "Identical representation maps whose items carry different colours",
+  "require": [],
+  "forbid": [
+   "DUP_TYPE",
+   "DUP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "2iBy8h$sT6eP80SUXo6fsJ",
+   "0YzJXrazLCdOOgM8udw$92"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.4",
+  "kind": "Negative",
+  "title": "IFC2X3: co-located products with their own placements, as the schema requires",
+  "require": [],
+  "forbid": [
+   "DUP_PLACEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "1iE8YrSFH7Le3Za0twd6Dw",
+   "3o1HsNZpX6uQWmUZnjgaGs"
+  ],
+  "scope": "file",
+  "schema": "IFC2X3",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "slab"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.4b",
+  "kind": "Negative",
+  "title": "IFC4: site, building and storey at the origin, each relative to its parent (D-08)",
+  "require": [],
+  "forbid": [
+   "DUP_PLACEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "0K3hNGEgf5V9wJeC_NEl9S",
+   "3soih$utn6pv5Gt4oI5kBo",
+   "1HW82kgcX7rgbH$NZyod8t"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "origin"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.4d",
+  "kind": "Negative",
+  "title": "Door at its opening's origin, placed relative to the opening (D-08)",
+  "require": [],
+  "forbid": [
+   "DUP_PLACEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "1ubWQfCRX9ph2dXgbX6oEO",
+   "3Gdh4LAdn2vuyybPrPPGhp"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.4m",
+  "kind": "Negative",
+  "title": "Metres: placements 20 mm apart",
+  "require": [],
+  "forbid": [
+   "DUP_PLACEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "2KnVaLTdb5Y9FGKtnoMMTX",
+   "3QlzRtMKHFkQe4mpTU0$Zw"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "m",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "slab"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.4p",
+  "kind": "Negative",
+  "title": "Connected ports, each placed relative to its own pipe (D-08)",
+  "require": [],
+  "forbid": [
+   "DUP_PLACEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "3RGEfJCmj7ieULdU1hh_9$",
+   "2v3M5rmnv5rQqDj0y7dL1j"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.4r",
+  "kind": "Negative",
+  "title": "Two elements at one position, rotated 2 degrees apart",
+  "require": [],
+  "forbid": [
+   "DUP_PLACEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "3IIw8qCjHBwAAtAKwWsIJI",
+   "0stAce8UjFa8EydKTnoDGW"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-8.4s",
+  "kind": "Negative",
+  "title": "Two elements already sharing one placement entity",
+  "require": [],
+  "forbid": [
+   "DUP_PLACEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "2e5f2_uqbFCv8mTbfZ2Jmq",
+   "1ez1u4BqD0G8LvoQi0VbF8"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "slab"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-9.1",
+  "kind": "Negative",
+  "title": "OwnerHistories differing only in dates",
+  "require": [],
+  "forbid": [
+   "DUP_OWNER_HISTORY"
+  ],
+  "severity": "",
+  "entities": [],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "N-9.2",
+  "kind": "Negative",
+  "title": "Same layers in a different order",
+  "require": [],
+  "forbid": [
+   "DUP_MATERIAL_SET"
+  ],
+  "severity": "",
+  "entities": [
+   "#37",
+   "#78"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-1.1a",
+  "kind": "Positive",
+  "title": "Byte-identical copy of a file",
+  "require": [
+   "DUP_FILE"
+  ],
+  "forbid": [],
+  "severity": "WARNING-QTO",
+  "entities": [],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-1.1b",
+  "kind": "Positive",
+  "title": "Copy with the same data and a different header time stamp",
+  "require": [
+   "DUP_FILE"
+  ],
+  "forbid": [],
+  "severity": "WARNING-QTO",
+  "entities": [],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-2.1",
+  "kind": "Positive",
+  "title": "Two elements in one file share a GlobalId",
+  "require": [
+   "DUP_GUID"
+  ],
+  "forbid": [],
+  "severity": "CRITICAL-SCHEMA",
+  "entities": [
+   "1CONvhJ45B5Bk6bINLzq0G",
+   "1CONvhJ45B5Bk6bINLzq0G"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": false,
+  "schema_note": "IfcRoot.UR1: GlobalId must be unique",
+  "ingredients": [
+   "wall",
+   "slab"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-2.2",
+  "kind": "Positive",
+  "title": "Second file shares one GlobalId; element 100 m away",
+  "require": [
+   "CROSS_FILE_GUID"
+  ],
+  "forbid": [],
+  "severity": "CRITICAL-SCHEMA",
+  "entities": [
+   "3M2grawlP2ZhQpYJsGmhYp",
+   "3M2grawlP2ZhQpYJsGmhYp"
+  ],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-3.1",
+  "kind": "Positive",
+  "title": "Exact copy of an element at the same place",
+  "require": [
+   "DUP_ELEMENT"
+  ],
+  "forbid": [],
+  "severity": "CRITICAL-QTO",
+  "entities": [
+   "37Jpe04Gj7s8B0Shto9U34",
+   "02NvjN4vPCSwVoHSL$$_Oh"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-3.2",
+  "kind": "Positive",
+  "title": "Copy at the same place with a different property value",
+  "require": [
+   "OVERLAP_ELEMENT"
+  ],
+  "forbid": [],
+  "severity": "WARNING-QTO",
+  "entities": [
+   "0x8T7YfZ56ZeslFdQn1ORl",
+   "1i2SPMiM11VAoUT9CJOEyG"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-3.2m",
+  "kind": "Positive",
+  "title": "Metres: copy with one different value at the same place",
+  "require": [
+   "OVERLAP_ELEMENT"
+  ],
+  "forbid": [],
+  "severity": "WARNING-QTO",
+  "entities": [
+   "0$ZqMCUH57M8RWu54XuKfM",
+   "3zW4quX8T4iwQkFPKsUGnd"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "m",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-3.3",
+  "kind": "Positive",
+  "title": "Proxy reusing a typed element's placement and geometry",
+  "require": [
+   "REDUNDANT_PROXY"
+  ],
+  "forbid": [],
+  "severity": "WARNING-INTEROP",
+  "entities": [
+   "2bG_QBJNTBQuf0xaHxkUQq",
+   "1$J4a$C911s9ljyQJbmIbz"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-3.4",
+  "kind": "Positive",
+  "title": "Co-located copy with one property under a synonym name",
+  "require": [
+   "SEMANTIC_DUP"
+  ],
+  "forbid": [],
+  "severity": "CRITICAL-QTO",
+  "entities": [
+   "2yBd66xg55ieOnlCy8fmXj",
+   "1FRhlnqSfCSBR453s0$mFL"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-3.4s",
+  "kind": "Positive",
+  "title": "Semantic copy sharing the target's placement entity (D-10)",
+  "require": [
+   "SEMANTIC_DUP"
+  ],
+  "forbid": [],
+  "severity": "CRITICAL-QTO",
+  "entities": [
+   "3f0OPHlNv8Mvx4CT0samlD",
+   "2tdCkFqhjB9g5$MuWsS_9S"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-3.5",
+  "kind": "Positive",
+  "title": "Same element at the same place in a second file, one conflicting value",
+  "require": [
+   "CROSS_DISCIPLINE_OVERLAP"
+  ],
+  "forbid": [],
+  "severity": "WARNING-INTEROP",
+  "entities": [
+   "0mOHz18P17ov4qyYi83jzl",
+   "0CFHT52UPBTeEIq$wYvNet"
+  ],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-3.6",
+  "kind": "Positive",
+  "title": "Co-located copy dated 400 days later",
+  "require": [
+   "SUPERSEDED_ELEMENT"
+  ],
+  "forbid": [],
+  "severity": "CRITICAL-QTO",
+  "entities": [
+   "2cQvr0fOH3AxHG4BE1OTMa",
+   "1hQlA9xNP8velx0hJ$uYCo"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-3.7",
+  "kind": "Positive",
+  "title": "Phase Demolished set on an element in the model",
+  "require": [
+   "PHASE_CONFLICT"
+  ],
+  "forbid": [],
+  "severity": "INFO-QTO",
+  "entities": [
+   "2ptC$WVYjBHvryF6PDGyyV"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-3.8a",
+  "kind": "Positive",
+  "title": "Second storey at the same elevation",
+  "require": [
+   "DUP_STOREY"
+  ],
+  "forbid": [],
+  "severity": "WARNING-SOFTWARE",
+  "entities": [
+   "2fItorVCbFcgCWqClaZTp_",
+   "2cka1EASHCNxLr4Xd9XmmU"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-3.8b",
+  "kind": "Positive",
+  "title": "Second building with the same name",
+  "require": [
+   "DUP_BUILDING"
+  ],
+  "forbid": [],
+  "severity": "WARNING-SOFTWARE",
+  "entities": [
+   "1b3BEptoPEfhvETtafYgrQ",
+   "35mOxZ2lTAY84YK4IY5nwb"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-4.1",
+  "kind": "Positive",
+  "title": "Proxy named 'Door D99'",
+  "require": [
+   "MISCLASS_PROXY"
+  ],
+  "forbid": [],
+  "severity": "WARNING-INTEROP",
+  "entities": [
+   "090UdEfgn4ePNFpInhoX8o"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-4.2",
+  "kind": "Positive",
+  "title": "Plain proxies above 25% of products",
+  "require": [
+   "HIGH_PROXY_RATIO"
+  ],
+  "forbid": [],
+  "severity": "WARNING-INTEROP",
+  "entities": [],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-5.1",
+  "kind": "Positive",
+  "title": "Type copied completely; one instance moved to the copy",
+  "require": [
+   "DUP_TYPE"
+  ],
+  "forbid": [],
+  "severity": "WARNING-INTEROP",
+  "entities": [
+   "2azDXoohrE_u28X8WwfXxs",
+   "23Fkn6Llj8RBrgfObHuESP"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "wall2"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-5.2",
+  "kind": "Positive",
+  "title": "Type copied with the same name and properties, different Description",
+  "require": [
+   "NEAR_DUP_TYPE"
+  ],
+  "forbid": [],
+  "severity": "WARNING-INTEROP",
+  "entities": [
+   "2hgmMGKun28udP8IZxFSCl",
+   "3oLUtd8A10mBWkHCRtn24A"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "wall2"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-5.3",
+  "kind": "Positive",
+  "title": "Type with no instances",
+  "require": [
+   "ORPHAN_TYPE"
+  ],
+  "forbid": [],
+  "severity": "INFO-BLOAT",
+  "entities": [
+   "1yvDS9iL55BfGFVSY4liC6"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-6.1",
+  "kind": "Positive",
+  "title": "Same property set attached twice, same values",
+  "require": [
+   "DUP_PSET_ON_ELEMENT"
+  ],
+  "forbid": [],
+  "severity": "WARNING-SOFTWARE",
+  "entities": [
+   "2M$33Q8x1FEhlG29rsbjU4"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-6.2",
+  "kind": "Positive",
+  "title": "Same property set attached twice, one value differs",
+  "require": [
+   "CONTRADICTORY_PROPS"
+  ],
+  "forbid": [],
+  "severity": "CRITICAL-INTEROP",
+  "entities": [
+   "3Zq_bDD$1FiAhuRD8RC4Wk"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-6.3a",
+  "kind": "Positive",
+  "title": "Identical Revit system set on two elements",
+  "require": [
+   "SHARED_PSET"
+  ],
+  "forbid": [],
+  "severity": "INFO-LOW-BLOAT",
+  "entities": [
+   "2ntxnc4R57Uv7c2W9mnlxR",
+   "1sBWxDavr0Bw1BumTCLBU1"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "slab"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-6.3b",
+  "kind": "Positive",
+  "title": "Identical set on two instances of one type",
+  "require": [
+   "SHARED_PSET_STRUCTURAL"
+  ],
+  "forbid": [],
+  "severity": "INFO-LOW-BLOAT",
+  "entities": [
+   "3e5KX9XFDEXRwOTxeSJcXq",
+   "0CDmYBUtT8qealV0BkjjdC"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "wall2"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-6.3c",
+  "kind": "Positive",
+  "title": "Identical set on two elements of different types",
+  "require": [
+   "SHARED_PSET_ACCIDENTAL"
+  ],
+  "forbid": [],
+  "severity": "INFO-INTEROP",
+  "entities": [
+   "0kIooiIWrCdh6RnGhvih15",
+   "2J8T2XxjjBhwT5ru5K9gt6"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "slab_typed"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-6.4",
+  "kind": "Positive",
+  "title": "Same quantity set attached twice",
+  "require": [
+   "DUP_QSET_ON_ELEMENT"
+  ],
+  "forbid": [],
+  "severity": "WARNING-SOFTWARE",
+  "entities": [
+   "2MNHZlTY134Oe8wv$R2F5V"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-6.5a",
+  "kind": "Positive",
+  "title": "FireRating and fire_rating with the same value",
+  "require": [
+   "SYNONYM_PROPS"
+  ],
+  "forbid": [],
+  "severity": "INFO-INTEROP",
+  "entities": [
+   "0RZANZGMP4uB6LMbCZh1$d"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-6.5b",
+  "kind": "Positive",
+  "title": "FireRating and fire_rating with different values",
+  "require": [
+   "SYNONYM_CONFLICT"
+  ],
+  "forbid": [],
+  "severity": "WARNING-INTEROP",
+  "entities": [
+   "0Rin7G$yX4zP5t28byMy2T"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-6.6",
+  "kind": "Positive",
+  "title": "Instance set repeating every value of its type set",
+  "require": [
+   "REDUNDANT_INSTANCE_PSET"
+  ],
+  "forbid": [],
+  "severity": "INFO-BLOAT",
+  "entities": [
+   "0ql8MHRJzFQRVLpaHgB4rL"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-6.7",
+  "kind": "Positive",
+  "title": "IFC4: identical property set copied on two types",
+  "require": [
+   "SHARED_TYPE_PSET"
+  ],
+  "forbid": [],
+  "severity": "INFO-BLOAT",
+  "entities": [
+   "3k7r3_YzL0ThK_JD6DaVe1",
+   "0owp5pFtLAmxjh5oIZ0Y8p"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "slab_typed"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-7.1",
+  "kind": "Positive",
+  "title": "Element contained in two storeys",
+  "require": [
+   "DUP_SPATIAL_CONTAINMENT"
+  ],
+  "forbid": [],
+  "severity": "WARNING-SOFTWARE",
+  "entities": [
+   "1stP5FeyHFywezsVNFMYrY"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": false,
+  "schema_note": "ContainedInStructure SET [0:1]: an element is contained in one structure only",
+  "ingredients": [
+   "wall",
+   "storey2"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-7.1r",
+  "kind": "Positive",
+  "title": "Element contained twice in the same storey (fixable, D-09)",
+  "require": [
+   "DUP_SPATIAL_CONTAINMENT"
+  ],
+  "forbid": [],
+  "severity": "WARNING-SOFTWARE",
+  "entities": [
+   "3s6Tt5aeT6ch5yC4rizdQf"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": false,
+  "schema_note": "ContainedInStructure SET [0:1]: an element is contained in one structure only",
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-7.2",
+  "kind": "Positive",
+  "title": "Extra material association",
+  "require": [
+   "DUP_MATERIAL_ASSOC"
+  ],
+  "forbid": [],
+  "severity": "WARNING-SOFTWARE",
+  "entities": [
+   "3NMICznfP5wvsgR1hTMk$I"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-7.3",
+  "kind": "Positive",
+  "title": "Same classification reference attached twice",
+  "require": [
+   "DUP_CLASSIFICATION"
+  ],
+  "forbid": [],
+  "severity": "WARNING-INTEROP",
+  "entities": [
+   "3Jx8bexTb1CwgvicvE4sAD"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-7.4",
+  "kind": "Positive",
+  "title": "Element assigned to one group twice",
+  "require": [
+   "DUP_GROUP_ASSIGN"
+  ],
+  "forbid": [],
+  "severity": "WARNING-SOFTWARE",
+  "entities": [
+   "23CYjSTuXEPxJ_rTmTybcI"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-7.5",
+  "kind": "Positive",
+  "title": "Storey aggregated into its building twice",
+  "require": [
+   "DUP_AGGREGATION"
+  ],
+  "forbid": [],
+  "severity": "WARNING-INTEROP",
+  "entities": [
+   "2EXZgP6DPBg8J1CwZTkLGg"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": false,
+  "schema_note": "Decomposes SET [0:1]: an object is aggregated into one parent only",
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-7.6",
+  "kind": "Positive",
+  "title": "Contained element also aggregated into an assembly",
+  "require": [
+   "PARALLEL_DECOMPOSITION"
+  ],
+  "forbid": [],
+  "severity": "INFO-SCHEMA",
+  "entities": [
+   "15piJAESP3o9WYR50WCnPZ"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-8.1",
+  "kind": "Positive",
+  "title": "Copy 100 m away with its own identical representation",
+  "require": [
+   "DUP_GEOMETRY"
+  ],
+  "forbid": [],
+  "severity": "INFO-BLOAT",
+  "entities": [
+   "2$2yjx19vFWuoZGWptcYSW",
+   "1$L3$l2Vv3d9ej9i78nFml"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-8.2",
+  "kind": "Positive",
+  "title": "Second 'Body' representation on one element",
+  "require": [
+   "DUP_REP_CONTEXT"
+  ],
+  "forbid": [],
+  "severity": "WARNING-SOFTWARE",
+  "entities": [
+   "1WCGAh2sP06ACzE$zGDmMQ"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-8.3",
+  "kind": "Positive",
+  "title": "Two RepresentationMaps with identical content, each used once",
+  "require": [
+   "DUP_MAPPED_ITEM"
+  ],
+  "forbid": [],
+  "severity": "INFO-BLOAT",
+  "entities": [
+   "#88",
+   "#101"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-8.4",
+  "kind": "Positive",
+  "title": "Other element given its own placement with the same parent and relative transform",
+  "require": [
+   "DUP_PLACEMENT"
+  ],
+  "forbid": [],
+  "severity": "INFO-BLOAT",
+  "entities": [
+   "0uaf5iHgbFJfGRtfyRBT_X",
+   "39e$B84gr9E9XTlmDIcimB"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "slab"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-8.4n",
+  "kind": "Positive",
+  "title": "Eight elements with their own placements under one parent, one relative transform (IFC4)",
+  "require": [
+   "DUP_PLACEMENT"
+  ],
+  "forbid": [],
+  "severity": "INFO-BLOAT",
+  "entities": [
+   "3QGrfeVPD2SvH3Ia40vbmU",
+   "3VQ_k86X537hwQFgLkmrDU",
+   "1cnIIR6NL2dRS27C42Rhze",
+   "1QB_oHszX6NfyA5rNeuSK6",
+   "2$H9MaMtz2xgVg79jPxg6Y",
+   "1lWGYhkn16q8z2djHYBpec",
+   "2QFX8zaQXFvh7CsFQgb8xQ",
+   "1oRVVoaTj0qvdnyRJQZZP4"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-9.1",
+  "kind": "Positive",
+  "title": "Identical OwnerHistory created and assigned",
+  "require": [
+   "DUP_OWNER_HISTORY"
+  ],
+  "forbid": [],
+  "severity": "INFO-BLOAT",
+  "entities": [
+   "#75",
+   "#76"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "P-9.2",
+  "kind": "Positive",
+  "title": "Material layer set copied",
+  "require": [
+   "DUP_MATERIAL_SET"
+  ],
+  "forbid": [],
+  "severity": "INFO-BLOAT",
+  "entities": [
+   "#37",
+   "#78"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "R-01",
+  "kind": "Precedence",
+  "title": "Exact copy: 3.1 explains geometry, placement and set duplicates",
+  "require": [
+   "DUP_ELEMENT"
+  ],
+  "forbid": [
+   "DUP_GEOMETRY",
+   "DUP_PLACEMENT",
+   "SHARED_PSET",
+   "SHARED_PSET_STRUCTURAL",
+   "SHARED_PSET_ACCIDENTAL"
+  ],
+  "severity": "",
+  "entities": [
+   "1VHuEiX_T0Ku2pGnx1_p0j",
+   "1lvNuJtbT8s9UcaFBLiIWP"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "R-02",
+  "kind": "Precedence",
+  "title": "Semantic duplicate: 3.4 explains the overlap",
+  "require": [
+   "SEMANTIC_DUP"
+  ],
+  "forbid": [
+   "OVERLAP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "186ixh$f1CPhTmih5xC_4P",
+   "2vLYrpmQn8D8fiAeojLmMy"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "R-03",
+  "kind": "Precedence",
+  "title": "Superseded copy: 3.6 explains the overlap",
+  "require": [
+   "SUPERSEDED_ELEMENT"
+  ],
+  "forbid": [
+   "OVERLAP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "0yK4uJxFXAq8Yt9DuuIFn_",
+   "3PNmfTiA56gwHgKiD__ZSc"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "R-04",
+  "kind": "Precedence",
+  "title": "8.1 group only partly explained by 3.1: the rest stays primary (D-03)",
+  "require": [
+   "DUP_GEOMETRY"
+  ],
+  "forbid": [],
+  "severity": "",
+  "entities": [
+   "33tRFjEqD5JP8g4Wq1ssyF",
+   "0P70rGGjj5Z98v8CHH4nrz"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "R-05",
+  "kind": "Precedence",
+  "title": "Exact copy is not also an overlap",
+  "require": [
+   "DUP_ELEMENT"
+  ],
+  "forbid": [
+   "OVERLAP_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "1yMEoV$0L2jgQkgamj87S5",
+   "3FMWSZ_Bf5Le7N4GniwxMy"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "R-06",
+  "kind": "Precedence",
+  "title": "Identical types are not also near-duplicates",
+  "require": [
+   "DUP_TYPE"
+  ],
+  "forbid": [
+   "NEAR_DUP_TYPE"
+  ],
+  "severity": "",
+  "entities": [
+   "1KS930yrD46BzcIXxUEE3n",
+   "1GuxitjeXBeQTxAnYw$hMV"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall",
+   "wall2"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "R-07",
+  "kind": "Precedence",
+  "title": "6.2 refines 6.1",
+  "require": [
+   "CONTRADICTORY_PROPS"
+  ],
+  "forbid": [
+   "DUP_PSET_ON_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "1mnpaPhTLBVfgiGH8x0YHv"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "R-08",
+  "kind": "Precedence",
+  "title": "Duplicate quantity set counted once",
+  "require": [
+   "DUP_QSET_ON_ELEMENT"
+  ],
+  "forbid": [
+   "DUP_PSET_ON_ELEMENT"
+  ],
+  "severity": "",
+  "entities": [
+   "3L0wyx9iXDgO4gq8tmxNy$"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "R-09",
+  "kind": "Precedence",
+  "title": "Duplicate storey explains its placement and semantic duplicates",
+  "require": [
+   "DUP_STOREY"
+  ],
+  "forbid": [
+   "DUP_PLACEMENT",
+   "SEMANTIC_DUP"
+  ],
+  "severity": "",
+  "entities": [
+   "1lZir7GQH1Oxu4u6OIAk4x",
+   "3epKRTEer1tvhcf609i3Dw"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "R-10",
+  "kind": "Precedence",
+  "title": "Redundant proxy is not also misclassified",
+  "require": [
+   "REDUNDANT_PROXY"
+  ],
+  "forbid": [
+   "MISCLASS_PROXY"
+  ],
+  "severity": "",
+  "entities": [
+   "037TB81p948850JOgHB$_S",
+   "26FPoEUCvFUxsndVpegUs1"
+  ],
+  "scope": "file",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "R-11",
+  "kind": "Precedence",
+  "title": "Duplicate file explains its GlobalId conflicts and overlaps",
+  "require": [
+   "DUP_FILE"
+  ],
+  "forbid": [
+   "CROSS_FILE_GUID",
+   "CROSS_DISCIPLINE_OVERLAP"
+  ],
+  "severity": "",
+  "entities": [],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ },
+ {
+  "bench": "IfcReduceBench",
+  "version": "1.0.0",
+  "test": "R-12",
+  "kind": "Precedence",
+  "title": "Shared GlobalId at the same place: 2.2 explains the overlap",
+  "require": [
+   "CROSS_FILE_GUID"
+  ],
+  "forbid": [
+   "CROSS_DISCIPLINE_OVERLAP"
+  ],
+  "severity": "",
+  "entities": [
+   "0VfZ7beb5BZuTu638U4Sbn",
+   "0VfZ7beb5BZuTu638U4Sbn"
+  ],
+  "scope": "folder",
+  "schema": "IFC4",
+  "units": "mm",
+  "schema_valid": true,
+  "ingredients": [
+   "wall"
+  ]
+ }
+]

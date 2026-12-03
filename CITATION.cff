@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use IfcReduce, please cite it as below."
+title: "IfcReduce: detection and lossless removal of duplicated information in IFC models"
+version: 1.0.0
+license: Apache-2.0
+authors:
+  - family-names: Martinez
+    given-names: Pablo
+    affiliation: "Northumbria University"
+  - family-names: Benghi
+    given-names: Claudio
+    affiliation: "Northumbria University"
+repository-code: "https://github.com/PabloMarRod/IfcReduce"
+keywords:
+  - IFC
+  - BIM
+  - data quality
+  - duplication
+  - ISO 19650
